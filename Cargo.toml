@@ -1,0 +1,15 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/eikopixel",
+    "crates/eikopixel-cli",
+]
+
+[workspace.package]
+edition = "2021"
+rust-version = "1.73"
+license = "BSD-2-Clause"
+repository = "https://github.com/eikopixel/eikopixel"
+
+[profile.release]
+overflow-checks = true

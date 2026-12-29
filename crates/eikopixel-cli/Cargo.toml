@@ -1,0 +1,20 @@
+[package]
+name = "eikopixel-cli"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+description = "The eikopixel command: validate PNG and DIB raster streams"
+
+[[bin]]
+name = "eikopixel"
+path = "src/main.rs"
+
+[dependencies]
+# The format models live in their own repositories (eikopixel/eikopixel-dib,
+# eikopixel/eikopixel-png) and are consumed from crates.io.
+eikopixel-dib = "0.1.1"
+eikopixel-png = "0.2.1"
+serde_json = "1"
