@@ -14,7 +14,8 @@ path = "src/main.rs"
 
 [dependencies]
 # The format models live in their own repositories (eikopixel/eikopixel-dib,
-# eikopixel/eikopixel-png) and are consumed from crates.io.
+# eikopixel/eikopixel-png) and are consumed from crates.io. The catalog
+# carries the published versions; bump when the 0.2.0 / 0.3.0 releases land.
 eikopixel-dib = "0.1.1"
 eikopixel-png = "0.2.1"
 serde_json = "1"

@@ -46,7 +46,7 @@ unreadable file, or a file that is neither PNG nor DIB).
 
 ```toml
 [dependencies]
-eikopixel = "0.1"
+eikopixel = "0.2"
 ```
 
 ## Links

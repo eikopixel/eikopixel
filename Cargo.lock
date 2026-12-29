@@ -15,12 +15,12 @@ dependencies = [
 [[package]]
 name = "eikopixel"
 version = "0.1.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "b7166883fea258cdf3476ede0d6ebaa67107f12637b35e16e70abcbecda1c72c"
 
 [[package]]
 name = "eikopixel"
-version = "0.1.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b7166883fea258cdf3476ede0d6ebaa67107f12637b35e16e70abcbecda1c72c"
+version = "0.2.0"
 
 [[package]]
 name = "eikopixel-cli"
@@ -37,7 +37,7 @@ version = "0.1.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "5b78d4009d2a7ced8d8f65487a4a2293df15f7cb53ef97151dac334424d8e004"
 dependencies = [
- "eikopixel 0.1.1 (registry+https://github.com/rust-lang/crates.io-index)",
+ "eikopixel 0.1.1",
 ]
 
 [[package]]
@@ -46,7 +46,7 @@ version = "0.2.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "3dfcf1f67da70f3851d729f5ca2708fb21fcb39a798d391e5633aec5cd2eb293"
 dependencies = [
- "eikopixel 0.1.1 (registry+https://github.com/rust-lang/crates.io-index)",
+ "eikopixel 0.1.1",
  "libz-sys",
 ]
 
