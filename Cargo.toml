@@ -2,10 +2,13 @@
 resolver = "2"
 members = [
     "crates/eikopixel",
+    "crates/eikopixel-avif",
     "crates/eikopixel-bmp",
     "crates/eikopixel-cli",
     "crates/eikopixel-gif",
+    "crates/eikopixel-heic",
     "crates/eikopixel-jpeg",
+    "crates/eikopixel-jxl",
     "crates/eikopixel-tiff",
     "crates/eikopixel-webp",
 ]
