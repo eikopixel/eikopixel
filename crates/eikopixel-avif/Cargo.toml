@@ -1,0 +1,16 @@
+[package]
+name = "eikopixel-avif"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Eikogram AVIF codec: pure-Rust decode and encode over the eikopixel raster super-model"
+
+[dependencies]
+eikopixel = { version = "0.2.0", path = "../eikopixel" }
+# Pure-Rust HEIF container and AV1 decoder (MIT OR Apache-2.0).
+heifer = { version = "=0.10.2", default-features = false, features = ["avif"] }
+# Pure-Rust AVIF encoder over rav1e (BSD-3-Clause); assembly is disabled so
+# no nasm/C toolchain is needed.
+ravif = { version = "=0.13.0", default-features = false }
