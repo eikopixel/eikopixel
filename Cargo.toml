@@ -2,7 +2,12 @@
 resolver = "2"
 members = [
     "crates/eikopixel",
+    "crates/eikopixel-bmp",
     "crates/eikopixel-cli",
+    "crates/eikopixel-gif",
+    "crates/eikopixel-jpeg",
+    "crates/eikopixel-tiff",
+    "crates/eikopixel-webp",
 ]
 
 [workspace.package]
