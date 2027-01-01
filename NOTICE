@@ -1,0 +1,28 @@
+eikopixel
+Copyright (c) 2026 Ribose Inc.
+Licensed under the BSD 3-Clause License (see LICENSE).
+
+Third-party material
+
+Partial-Fill blend transfer
+(crates/eikopixel/src/blend.rs: FillMode, FillOptions, partial_pixel; the
+partial-Fill tests in crates/eikopixel/tests/blend.rs)
+
+Ported from craft-fill-blend (crates/fill-blend/src/lib.rs and
+tests/it/main.rs) in craft-libs, Copyright (c) 2026 ArtCraft Team and the
+craft-libs contributors, licensed under the MIT License or the Apache
+License, Version 2.0, at your option.
+https://github.com/storytold/craft-libs
+
+craft-fill-blend is based on Storytold EffectCraft's reviewed Fill transfer,
+Copyright (c) 2026 ArtCraft Team and the EffectCraft contributors, licensed
+under the MIT License or the Apache License, Version 2.0, at your option
+(https://github.com/storytold/effectcraft).
+
+The MIT and Apache-2.0 license texts are in licenses/craft-fill-blend/.
+
+The blend-mode and compositing functions in crates/eikopixel/src/blend.rs
+(BlendMode, blend_rgb, blend_channel, lum, composite, composite_surface,
+composite_f32_pixels) implement the public formulas of ISO 32000-2 and the
+W3C Compositing and Blending Level 1 specification clean-room and carry no
+third-party code.
