@@ -75,3 +75,21 @@ third-party code.
 
 The MIT and Apache-2.0 license texts for the craft-libs ports are in
 licenses/craft-libs/.
+
+High-quality image resampling
+(crates/eikopixel/src/resample.rs; the resampling tests in
+crates/eikopixel/tests/resample.rs)
+
+Ported from PhotoCraft (crates/algo/src/resample.rs and its tests,
+crates/algo/src/sharpen/exact.rs, crates/algo/src/blur.rs and
+crates/algo/src/image.rs), Copyright (c) 2026 ArtCraft Team and the
+PhotoCraft contributors, licensed under the MIT License or the Apache
+License, Version 2.0, at your option.
+https://github.com/storytold/photocraft
+
+The MIT and Apache-2.0 license texts are in licenses/photocraft/.
+
+The resampling formulas are the public Keys cubic and Lanczos-3 kernels;
+PhotoCraft contributed the Photoshop-fitted parameter measurements, the pass
+planner, the premultiplied-alpha handling, the Preserve Details sharpening
+and deringing, and the Photoshop reference test vectors.

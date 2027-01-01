@@ -22,9 +22,15 @@
 //!   [`AnnotatedSurface`]) that leaves [`Surface`] and its literal
 //!   construction unchanged.
 
+//! * [`mod@resample`] carries high-quality separable resampling
+//!   ([`ResampleMethod`], [`ResampleOptions`], [`resample()`]).
+
 pub mod blend;
 pub mod caps;
 pub mod metadata;
+pub mod resample;
+
+pub use resample::{resample, ResampleMethod, ResampleOptions};
 
 pub use blend::{
     blend_channel, blend_rgb, composite, composite_f32_pixels, composite_surface, lum,
