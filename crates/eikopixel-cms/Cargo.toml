@@ -1,0 +1,31 @@
+[package]
+name = "eikopixel-cms"
+version = "0.1.0"
+autotests = false
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Pure-Rust ICC v2/v4 colour management over the eikopixel raster surface"
+# The FOGRA39 measurement data and the tests that read it stay in the repository.
+exclude = ["tests/data", "tests/fogra39.rs"]
+
+[dependencies]
+eikopixel = { version = "0.2.0", path = "../eikopixel" }
+# MD5 for the ICC profile ID (ICC.1:2022 section 7.2.18).
+md5 = { package = "md-5", version = "0.10", default-features = false }
+serde = { version = "1", optional = true, features = ["derive"] }
+
+[target.'cfg(not(target_arch = "wasm32"))'.dependencies]
+# Optional acceleration for large pixel buffers; rayon 1.11+ requires Rust 1.80,
+# so the default (sequential) build keeps the workspace's 1.73 floor.
+rayon = { version = "1", optional = true }
+
+[features]
+default = []
+serde = ["dep:serde"]
+parallel = ["dep:rayon"]
+
+[dev-dependencies]
+serde_json = "1"
+sha2 = { version = "0.10", default-features = false, features = ["std"] }
