@@ -11,7 +11,19 @@
 //!   layouts, indexed (palette) pixels, and CMYK;
 //! * [`ColorSpace`] and [`IccProfile`] carry the colour semantics;
 //! * [`Animation`] and [`Frame`] carry multi-frame framing (display delay,
-//!   disposal, blend) over the same [`Surface`] type.
+//!   disposal, blend) over the same [`Surface`] type;
+//! * [`blend`] carries straight-alpha blend modes ([`BlendMode`],
+//!   [`blend_rgb`]), source-over compositing ([`composite`],
+//!   [`composite_surface`]) and partial-Fill transfers ([`FillMode`],
+//!   [`partial_pixel`]).
+
+pub mod blend;
+
+pub use blend::{
+    blend_channel, blend_rgb, composite, composite_f32_pixels, composite_surface, lum,
+    partial_pixel, BlendMode, FillMode, FillOptions, LOSS_COLORSPACE_UNMANAGED,
+    LOSS_LAYOUT_CONVERTED, LOSS_NON_FINITE_VALUES, LOSS_PRECISION_REDUCED, LOSS_RANGE_CLAMPED,
+};
 
 use std::fmt;
 
