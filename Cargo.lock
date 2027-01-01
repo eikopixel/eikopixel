@@ -287,13 +287,13 @@ checksum = "b7166883fea258cdf3476ede0d6ebaa67107f12637b35e16e70abcbecda1c72c"
 
 [[package]]
 name = "eikopixel"
-version = "0.2.0"
+version = "0.2.1"
 
 [[package]]
 name = "eikopixel-avif"
 version = "0.1.0"
 dependencies = [
- "eikopixel 0.2.0",
+ "eikopixel 0.2.1",
  "heifer",
  "ravif",
 ]
@@ -302,14 +302,14 @@ dependencies = [
 name = "eikopixel-bmp"
 version = "0.1.0"
 dependencies = [
- "eikopixel 0.2.0",
+ "eikopixel 0.2.1",
 ]
 
 [[package]]
 name = "eikopixel-caps"
 version = "0.1.0"
 dependencies = [
- "eikopixel 0.2.0",
+ "eikopixel 0.2.1",
  "eikopixel-dds",
  "eikopixel-pnm",
  "eikopixel-qoi",
@@ -329,7 +329,7 @@ dependencies = [
 name = "eikopixel-cms"
 version = "0.1.0"
 dependencies = [
- "eikopixel 0.2.0",
+ "eikopixel 0.2.1",
  "md-5",
  "rayon",
  "serde",
@@ -341,7 +341,7 @@ dependencies = [
 name = "eikopixel-dds"
 version = "0.1.0"
 dependencies = [
- "eikopixel 0.2.0",
+ "eikopixel 0.2.1",
 ]
 
 [[package]]
@@ -358,7 +358,7 @@ name = "eikopixel-gif"
 version = "0.1.0"
 dependencies = [
  "color_quant",
- "eikopixel 0.2.0",
+ "eikopixel 0.2.1",
  "gif",
 ]
 
@@ -366,7 +366,7 @@ dependencies = [
 name = "eikopixel-heic"
 version = "0.1.0"
 dependencies = [
- "eikopixel 0.2.0",
+ "eikopixel 0.2.1",
  "heifer",
 ]
 
@@ -374,7 +374,7 @@ dependencies = [
 name = "eikopixel-jpeg"
 version = "0.1.0"
 dependencies = [
- "eikopixel 0.2.0",
+ "eikopixel 0.2.1",
  "jpeg-encoder",
  "zune-jpeg",
 ]
@@ -383,7 +383,7 @@ dependencies = [
 name = "eikopixel-jxl"
 version = "0.1.0"
 dependencies = [
- "eikopixel 0.2.0",
+ "eikopixel 0.2.1",
  "jixel",
  "jxl-oxide",
 ]
@@ -402,28 +402,28 @@ dependencies = [
 name = "eikopixel-pnm"
 version = "0.1.0"
 dependencies = [
- "eikopixel 0.2.0",
+ "eikopixel 0.2.1",
 ]
 
 [[package]]
 name = "eikopixel-qoi"
 version = "0.1.0"
 dependencies = [
- "eikopixel 0.2.0",
+ "eikopixel 0.2.1",
 ]
 
 [[package]]
 name = "eikopixel-tga"
 version = "0.1.0"
 dependencies = [
- "eikopixel 0.2.0",
+ "eikopixel 0.2.1",
 ]
 
 [[package]]
 name = "eikopixel-tiff"
 version = "0.1.0"
 dependencies = [
- "eikopixel 0.2.0",
+ "eikopixel 0.2.1",
  "tiff",
 ]
 
@@ -431,7 +431,7 @@ dependencies = [
 name = "eikopixel-webp"
 version = "0.1.0"
 dependencies = [
- "eikopixel 0.2.0",
+ "eikopixel 0.2.1",
  "image-webp",
 ]
 
