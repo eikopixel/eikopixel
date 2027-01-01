@@ -306,6 +306,17 @@ dependencies = [
 ]
 
 [[package]]
+name = "eikopixel-caps"
+version = "0.1.0"
+dependencies = [
+ "eikopixel 0.2.0",
+ "eikopixel-dds",
+ "eikopixel-pnm",
+ "eikopixel-qoi",
+ "eikopixel-tga",
+]
+
+[[package]]
 name = "eikopixel-cli"
 version = "0.1.0"
 dependencies = [
@@ -324,6 +335,13 @@ dependencies = [
  "serde",
  "serde_json",
  "sha2",
+]
+
+[[package]]
+name = "eikopixel-dds"
+version = "0.1.0"
+dependencies = [
+ "eikopixel 0.2.0",
 ]
 
 [[package]]
@@ -378,6 +396,27 @@ checksum = "3dfcf1f67da70f3851d729f5ca2708fb21fcb39a798d391e5633aec5cd2eb293"
 dependencies = [
  "eikopixel 0.1.1",
  "libz-sys",
+]
+
+[[package]]
+name = "eikopixel-pnm"
+version = "0.1.0"
+dependencies = [
+ "eikopixel 0.2.0",
+]
+
+[[package]]
+name = "eikopixel-qoi"
+version = "0.1.0"
+dependencies = [
+ "eikopixel 0.2.0",
+]
+
+[[package]]
+name = "eikopixel-tga"
+version = "0.1.0"
+dependencies = [
+ "eikopixel 0.2.0",
 ]
 
 [[package]]

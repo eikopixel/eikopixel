@@ -1,0 +1,11 @@
+[package]
+name = "eikopixel-dds"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Eikogram DDS codec: pure-Rust DirectDraw Surface decode (uncompressed and BC1-BC5) and uncompressed encode over the eikopixel raster super-model"
+
+[dependencies]
+eikopixel = { version = "0.2.0", path = "../eikopixel" }

@@ -16,14 +16,26 @@
 //!   [`blend_rgb`]), source-over compositing ([`composite`],
 //!   [`composite_surface`]) and partial-Fill transfers ([`FillMode`],
 //!   [`partial_pixel`]).
+//! * [`caps`] carries the format-neutral capability and fidelity-warning
+//!   vocabulary ([`FormatCaps`], [`FidelityWarning`], [`fidelity_warnings`]);
+//! * [`metadata`] carries the optional metadata sidecar ([`SurfaceMetadata`],
+//!   [`AnnotatedSurface`]) that leaves [`Surface`] and its literal
+//!   construction unchanged.
 
 pub mod blend;
+pub mod caps;
+pub mod metadata;
 
 pub use blend::{
     blend_channel, blend_rgb, composite, composite_f32_pixels, composite_surface, lum,
     partial_pixel, BlendMode, FillMode, FillOptions, LOSS_COLORSPACE_UNMANAGED,
     LOSS_LAYOUT_CONVERTED, LOSS_NON_FINITE_VALUES, LOSS_PRECISION_REDUCED, LOSS_RANGE_CLAMPED,
 };
+pub use caps::{
+    fidelity_loss_report, fidelity_warnings, planned_color_type, warnings_to_loss_report,
+    FidelityWarning, FormatCaps,
+};
+pub use metadata::{AnnotatedSurface, SurfaceMetadata};
 
 use std::fmt;
 

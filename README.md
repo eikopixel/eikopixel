@@ -19,6 +19,53 @@ Format-free pixel semantics only — no PNG chunk names, no DIB header names:
 
 The super-model imports nothing format-specific: it has no dependencies.
 
+## Codecs
+
+The workspace carries pure-Rust raster codec crates that project between
+their format models and `Surface`:
+
+| Crate | Formats | Notes |
+|---|---|---|
+| `eikopixel-pnm` | PNM/PAM/PFM | P1–P7 and PF/Pf, including PAM `CMYK`/`CMYK_ALPHA`, ASCII and binary, 8/16-bit and float |
+| `eikopixel-tga` | TGA | Uncompressed and RLE grayscale, true-color (15/16/24/32-bit BGR/BGRA) and color-mapped; RLE encode with TGA 2.0 footer |
+| `eikopixel-qoi` | QOI | Lossless 3/4-channel Quite OK Image |
+| `eikopixel-dds` | DDS | Uncompressed masks and 16-bit UNORM, BC1–BC5 block decode, uncompressed encode |
+
+Existing crates cover JPEG, WebP, TIFF, GIF, BMP, AVIF, JPEG XL and HEIC.
+Every codec crate exports its format-name constants (`FORMAT_NAME`,
+`FORMAT_EXTENSIONS`, `FORMAT_MIME_TYPE`), a `CAPS` capability declaration
+and a `fidelity_warnings` helper.
+
+## Capabilities, fidelity and metadata
+
+`eikopixel` carries the format-neutral capability vocabulary:
+
+* `FormatCaps` declares read/write support, native `ColorType`s, alpha, ICC,
+  EXIF, XMP, DPI and text support, animation, lossiness, palette
+  quantisation, binary alpha and dimension limits;
+* `fidelity_warnings` / `fidelity_loss_report` predict the losses of encoding
+  a `Surface` (with optional `SurfaceMetadata`) into a format described by
+  `FormatCaps`, as a `LossReport` with the same stable loss codes as the
+  codecs;
+* `SurfaceMetadata` is an optional sidecar (`exif`, `xmp`, `dpi`, `text`)
+  and `AnnotatedSurface` pairs it with a `Surface`. It is deliberately not a
+  field of `Surface`, so existing `Surface` struct-literal construction is
+  unchanged.
+
+`eikopixel-caps` maps format names to these declarations:
+
+```rust
+use eikopixel::Surface;
+use eikopixel_caps::{caps, fidelity_warnings, Format};
+
+let surface = Surface::from_rgba8(1, 1, vec![1, 2, 3, 128]).unwrap();
+assert!(caps(Format::Qoi).write);
+let report = fidelity_warnings(&surface, Format::Qoi);
+```
+
+`Format` carries stable names, extensions and MIME types, lookup by extension
+or name, and magic-number detection (`eikopixel_caps::detect`).
+
 ## The `eikopixel` command
 
 The workspace also carries `eikopixel-cli`, which builds the `eikopixel`
