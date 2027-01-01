@@ -1,0 +1,17 @@
+[package]
+name = "eikopixel-caps"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Eikogram raster codec capability matrix and fidelity warnings over the eikopixel raster super-model"
+
+[dependencies]
+eikopixel = { version = "0.2.0", path = "../eikopixel" }
+
+[dev-dependencies]
+eikopixel-pnm = { version = "0.1.0", path = "../eikopixel-pnm" }
+eikopixel-tga = { version = "0.1.0", path = "../eikopixel-tga" }
+eikopixel-qoi = { version = "0.1.0", path = "../eikopixel-qoi" }
+eikopixel-dds = { version = "0.1.0", path = "../eikopixel-dds" }

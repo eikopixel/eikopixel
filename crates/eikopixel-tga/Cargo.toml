@@ -1,0 +1,11 @@
+[package]
+name = "eikopixel-tga"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Eikogram TGA codec: pure-Rust uncompressed and RLE Targa decode and encode over the eikopixel raster super-model"
+
+[dependencies]
+eikopixel = { version = "0.2.0", path = "../eikopixel" }

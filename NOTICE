@@ -26,3 +26,52 @@ The blend-mode and compositing functions in crates/eikopixel/src/blend.rs
 composite_f32_pixels) implement the public formulas of ISO 32000-2 and the
 W3C Compositing and Blending Level 1 specification clean-room and carry no
 third-party code.
+
+Netpbm codec
+(crates/eikopixel-pnm/src/decode.rs, src/encode.rs, tests/codec.rs)
+
+Ported from craft-image-codecs (crates/image-codecs/src/codecs/pnm.rs and
+tests/it/pnm_headers.rs) in craft-libs, Copyright (c) 2026 ArtCraft Team and
+the craft-libs contributors, licensed under the MIT License or the Apache
+License, Version 2.0, at your option.
+https://github.com/storytold/craft-libs
+
+craft-image-codecs is moved from PhotoCraft's standalone photocraft-codecs
+crate; the Netpbm format implementation is clean-room work based on the
+Netpbm PBM/PGM/PPM/PAM/PFM public specifications.
+
+TGA codec
+(crates/eikopixel-tga/src/encode.rs, tests/codec.rs)
+
+The TGA encoder, its RLE packet unit tests and the round-trip tests are
+ported from craft-image-codecs (crates/image-codecs/src/codecs/tga.rs and
+tests/it/tga.rs) in craft-libs, Copyright (c) 2026 ArtCraft Team and the
+craft-libs contributors, licensed under the MIT License or the Apache
+License, Version 2.0, at your option.
+https://github.com/storytold/craft-libs
+
+The TGA decoder (crates/eikopixel-tga/src/decode.rs) is implemented
+clean-room from the Truevision TGA 2.0 specification and carries no
+third-party code.
+
+DDS codec
+(crates/eikopixel-dds/src/decode.rs, src/bc.rs, src/encode.rs, tests/codec.rs)
+
+The DDS header parser and BC1–BC5 block decoders are ported from craft-dds
+(crates/dds/src/lib.rs and src/bc.rs) in craft-libs, Copyright (c) 2026
+ArtCraft Team and the craft-libs contributors, licensed under the MIT License
+or the Apache License, Version 2.0, at your option; the uncompressed encoder
+is adapted from the same crate's legacy pixel-format table. The block formats
+follow Microsoft's public DDS documentation ("DDS", "Block Compression
+(Direct3D 10)" and "Texture Block Compression in Direct3D 11").
+https://github.com/storytold/craft-libs
+
+QOI codec
+(crates/eikopixel-qoi/src/decode.rs, src/encode.rs, tests/codec.rs)
+
+The QOI codec is implemented clean-room from the Quite OK Image format
+specification (https://qoiformat.org/qoi-specification.pdf) and carries no
+third-party code.
+
+The MIT and Apache-2.0 license texts for the craft-libs ports are in
+licenses/craft-libs/.
